@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 180 170"
+     fill="none"
+     stroke="#FFFFFF"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+  <!-- Calendar -->
+  <g stroke-width="2.5">
+    <rect x="30" y="48" width="140" height="112" rx="10"/>
+    <path d="M30 70 H170"/>
+    <rect x="135" y="36" width="10" height="24" rx="5"/>
+
+    <!-- Calendar grid -->
+    <rect x="43" y="80" width="114" height="68"/>
+    <path d="M59 80 V148
+             M75 80 V148
+             M91 80 V148
+             M107 80 V148
+             M123 80 V148
+             M139 80 V148
+             M43 97 H157
+             M43 114 H157
+             M43 131 H157"/>
+  </g>
+
+  <!-- Amisco symbol -->
+  <circle cx="57" cy="57" r="50"
+          stroke-width="6"/>
+
+  <path d="M45 38 H69"
+        stroke-width="6"/>
+
+  <path d="M45 77 L57 52 L69 77
+           M50 67 H64"
+        stroke-width="6"/>
+</svg>
